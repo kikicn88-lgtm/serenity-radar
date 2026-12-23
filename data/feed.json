@@ -1,7 +1,7 @@
 {
   "account": "@aleabitoreddit",
   "alias": "Serenity（白毛股神）",
-  "last_synced_utc": "2026-12-23T06:00:00Z",
+  "last_synced_utc": "2026-12-23T06:06:05Z",
   "market_stance": {
     "status": "短線觀望波動 · 長線堅守上游瓶頸",
     "updated": "2026-12-22",
@@ -16,7 +16,10 @@
       "title": "Ibiden 產能幾乎被預訂至 2035 年：上游瓶頸重要性高於整體 AI 資本開支",
       "summary": "Serenity 指出日本 IC 載板龍頭 Ibiden 產能幾乎排到 2035 年，需求能見度接近十年，輝達（NVDA）為核心推手。他強調即使未來市場擔憂 AI 整體 CapEx 增速放緩，最上游的關鍵物理瓶頸環節仍可能逆勢加速成長。",
       "takeaway": "波段觀察：與其猜大盤 CapEx 頂點，不如追蹤上游產能吃緊、交期拉長的瓶頸龍頭與二線受惠股。",
-      "tickers": ["NVDA", "4062.T"],
+      "tickers": [
+        "NVDA",
+        "4062.T"
+      ],
       "source": "X @aleabitoreddit / TechFlow 2026-12-22",
       "url": "https://www.techflowpost.com/en-US/newsletter/150810/ibiden-capacity-booked-to-2035-ai-supply-chain-bottleneck"
     },
@@ -28,7 +31,10 @@
       "title": "Sivers (SIVE) 獲文曄 580 萬美元 InP 雷射首筆大單，光互連放量啟動",
       "summary": "文曄（WT）向瑞典光子廠 Sivers Semiconductors（SIVE / 美股 OTC: SIVEF）下達首筆約 580 萬美元採購訂單，涵蓋約 100 萬顆 100mW 磷化銦（InP）雷射（估算單價 5～7 美元），將供應多家 800G+ 光模組廠並逐步放量。",
       "takeaway": "風控提醒：SIVE 屬於高波動小盤股，2026 下半年曾自高點深幅回撤，切忌追高，應等實單放量與量縮回測確認再以小倉 1R 評估。",
-      "tickers": ["SIVE", "SIVEF"],
+      "tickers": [
+        "SIVE",
+        "SIVEF"
+      ],
       "source": "X @aleabitoreddit / TechFlow 2026-12-22",
       "url": "https://www.techflowpost.com/en-US/newsletter/150810/ibiden-capacity-booked-to-2035-ai-supply-chain-bottleneck"
     },
@@ -40,7 +46,9 @@
       "title": "警告 Anthropic (ANT) 多頭進入倒數計時：「馬的壽命終究有限」",
       "summary": "Serenity 發文直言所有 Anthropic（ANT）多頭都已進入倒計時，以「馬的壽命終究有限」比喻高估值、高燒錢的純大模型行情恐難以持續，暗示資金應聚焦具定價權與現金流的硬體瓶頸而非純模型估值泡沫。",
       "takeaway": "波段觀察：對純 AI 應用／大模型概念股保持高度警惕，嚴格移動停利，避免估值壓縮。",
-      "tickers": ["ANT"],
+      "tickers": [
+        "ANT"
+      ],
       "source": "X @aleabitoreddit / Odaily 2026-12-19",
       "url": "https://news.cnyes.com/news/id/6699840"
     },
@@ -52,7 +60,12 @@
       "title": "光通訊雷射短缺恐延續至 2029 後，AXTI 稱 Scale-up 將帶動 100 倍 InP 襯底需求（並暗示 2027 港股 IPO）",
       "summary": "引述業界指出雷射短缺將是 2027 光模組出貨最大瓶頸（2029 前難緩解，高功率 SHP 雷射更久）；AXTI 在 UBS 會議表示全球僅三家核心 InP 襯底商，Scale-up 需求量級將從 10 倍躍升至 100 倍，並暗示其子公司有機會在 2027 年赴香港聯交所（HKEX）IPO 釋放估值。",
       "takeaway": "美港雙重焦點：美股盯 LITE / COHR / AXTI / MXL；港股提前關注 AXTI 子公司 2027 赴港上市動態。",
-      "tickers": ["AXTI", "LITE", "COHR", "MXL"],
+      "tickers": [
+        "AXTI",
+        "LITE",
+        "COHR",
+        "MXL"
+      ],
       "source": "X @aleabitoreddit / TrackSerenity 2026-12-06",
       "url": "https://www.trackserenity.com/zh"
     },
@@ -64,7 +77,11 @@
       "title": "馬斯克稱大型 GPU 集群租金顯著上漲，強利多 Neocloud 算力雲（NBIS / IREN / CRWV）",
       "summary": "Serenity 引述馬斯克觀察：大型 GPU 集群租金正在「顯著」上升、小型集群則下跌，且 SpaceX 迫切尋求租用更多算力跑 Grok，他判斷這對 NBIS、IREN、CoreWeave（CRWV）等專做大型 GPU 集群的雲端商屬強利多訊號。",
       "takeaway": "波段觀察：Neocloud 波動極大，務必關注融資結構與大型算力合約落地節奏，並嚴守停損。",
-      "tickers": ["NBIS", "IREN", "CRWV"],
+      "tickers": [
+        "NBIS",
+        "IREN",
+        "CRWV"
+      ],
       "source": "X @aleabitoreddit / TrackSerenity 2026-12-06",
       "url": "https://www.trackserenity.com/zh"
     },
@@ -76,7 +93,11 @@
       "title": "Google 鎖定約 2,000 萬顆 1.6T 光學 DSP 產能，上游搶料博弈升溫",
       "summary": "通路調查顯示 Google（GOOGL）效法 NVDA 提前鎖住約 2,000 萬顆光學 DSP 產能分配給合作模組廠，已導致 AAOI 等廠商 1.6T 爬坡受限。2027 全球 1.6T DSP 供給僅約 4,000～5,000 萬顆，雷射與 DSP 產能爭奪戰將白熱化。",
       "takeaway": "波段觀察：上游零組件（雷射、DSP、襯底）議價權上升；下游模組廠則需區分「誰拿得到料」。",
-      "tickers": ["GOOGL", "AAOI", "NVDA"],
+      "tickers": [
+        "GOOGL",
+        "AAOI",
+        "NVDA"
+      ],
       "source": "X @aleabitoreddit / TrackSerenity 2026-12-05",
       "url": "https://www.trackserenity.com/zh"
     },
@@ -88,7 +109,10 @@
       "title": "短線市場波動過劇宜等訊號；點名後量子密碼（PQC）硬體成資安新主線",
       "summary": "面對 12 月初極端震盪（恐懼貪婪指數曾跌至 2、加密市場急挫），Serenity 坦言「市場太反覆，最好等待更清晰訊號」。同時點名 NSA 推動聯邦系統加速轉向後量子密碼（首階段估耗資 71 億美元，硬體佔大宗），PQC 晶片與硬體將是資安板塊黑馬。",
       "takeaway": "倉位紀律：極端震盪期切勿硬拚，將作戰室大盤位階降至區間或防守水位，等待量縮止穩。",
-      "tickers": ["NET", "MSTR"],
+      "tickers": [
+        "NET",
+        "MSTR"
+      ],
       "source": "X @aleabitoreddit / TrackSerenity 2026-12-03",
       "url": "https://www.trackserenity.com/zh"
     }
@@ -98,46 +122,126 @@
       "sector": "光通訊 / CPO & 雷射器",
       "thesis": "AI 集群從 800G 升級至 1.6T / 3.2T，光互連雷射與 DSP 產能 2029 年前難以緩解，高功率（SHP）雷射缺口更久。",
       "tickers": [
-        { "symbol": "LITE", "market": "US", "role": "高功率雷射與光元件龍頭", "note": "直接受惠 800G/1.6T 與 CPO 需求" },
-        { "symbol": "COHR", "market": "US", "role": "光通訊模組與雷射晶片", "note": "光互連核心供應鏈" },
-        { "symbol": "AAOI", "market": "US", "role": "資料中心 800G/1.6T 光模組", "note": "高彈性但須緊盯 DSP 缺料與高回撤風險" },
-        { "symbol": "MRVL", "market": "US", "role": "光學 DSP + 客製化 ASIC + CPO", "note": "Serenity 長期看好的平台型核心股" },
-        { "symbol": "SIVEF", "market": "US/EU", "role": "InP 雷射器（瑞典 SIVE）", "note": "12/22 獲文曄 580 萬美元首筆實單，小盤極高波動" }
+        {
+          "symbol": "LITE",
+          "market": "US",
+          "role": "高功率雷射與光元件龍頭",
+          "note": "直接受惠 800G/1.6T 與 CPO 需求"
+        },
+        {
+          "symbol": "COHR",
+          "market": "US",
+          "role": "光通訊模組與雷射晶片",
+          "note": "光互連核心供應鏈"
+        },
+        {
+          "symbol": "AAOI",
+          "market": "US",
+          "role": "資料中心 800G/1.6T 光模組",
+          "note": "高彈性但須緊盯 DSP 缺料與高回撤風險"
+        },
+        {
+          "symbol": "MRVL",
+          "market": "US",
+          "role": "光學 DSP + 客製化 ASIC + CPO",
+          "note": "Serenity 長期看好的平台型核心股"
+        },
+        {
+          "symbol": "SIVEF",
+          "market": "US/EU",
+          "role": "InP 雷射器（瑞典 SIVE）",
+          "note": "12/22 獲文曄 580 萬美元首筆實單，小盤極高波動"
+        }
       ]
     },
     {
       "sector": "化合物半導體襯底（InP / GaAs）",
       "thesis": "全球僅三家核心 InP 襯底供應商，從 Scale-out 跨入 Scale-up 後襯底需求呈量級爆發，擴產週期長。",
       "tickers": [
-        { "symbol": "AXTI", "market": "US/HK連動", "role": "InP / GaAs 襯底龍頭", "note": "暗示子公司 2027 赴港交所 IPO，波動極劇烈" },
-        { "symbol": "IQE", "market": "UK", "role": "化合物半導體外延片", "note": "光通訊與量子上游外延供應商" }
+        {
+          "symbol": "AXTI",
+          "market": "US/HK連動",
+          "role": "InP / GaAs 襯底龍頭",
+          "note": "暗示子公司 2027 赴港交所 IPO，波動極劇烈"
+        },
+        {
+          "symbol": "IQE",
+          "market": "UK",
+          "role": "化合物半導體外延片",
+          "note": "光通訊與量子上游外延供應商"
+        }
       ]
     },
     {
       "sector": "Neocloud 大型 GPU 算力雲",
       "thesis": "大型 GPU 集群租金逆勢上漲、與小型集群分化，前沿模型（如 Grok）算力飢渴推升大型集群價值。",
       "tickers": [
-        { "symbol": "NBIS", "market": "US", "role": "歐洲大型 AI 算力雲", "note": "曾因可轉債套利錯殺獲 Serenity 力挺" },
-        { "symbol": "IREN", "market": "US", "role": "電力＋大型 AI 資料中心", "note": "高 Beta 算力＋電力雙題材" },
-        { "symbol": "CRWV", "market": "US", "role": "CoreWeave 專職 GPU 雲", "note": "需嚴盯融資成本與債務結構" }
+        {
+          "symbol": "NBIS",
+          "market": "US",
+          "role": "歐洲大型 AI 算力雲",
+          "note": "曾因可轉債套利錯殺獲 Serenity 力挺"
+        },
+        {
+          "symbol": "IREN",
+          "market": "US",
+          "role": "電力＋大型 AI 資料中心",
+          "note": "高 Beta 算力＋電力雙題材"
+        },
+        {
+          "symbol": "CRWV",
+          "market": "US",
+          "role": "CoreWeave 專職 GPU 雲",
+          "note": "需嚴盯融資成本與債務結構"
+        }
       ]
     },
     {
       "sector": "物理 AI / 機器人與太空",
       "thesis": "機器人大腦在美國、身體精密零件高度集中於亞洲；太空與實體 AI 為 2027–2029 長線大主題。",
       "tickers": [
-        { "symbol": "RKLB", "market": "US", "role": "太空發射與衛星零組件", "note": "Serenity 11 月重申長期看好" },
-        { "symbol": "VPG", "market": "US", "role": "精密力感測器（機器人靈巧手）", "note": "需防範中國供應商替代風險" },
-        { "symbol": "VLN", "market": "US", "role": "車用／機器人高速視覺傳輸晶片", "note": "淨現金充裕的小盤估值修復案例" }
+        {
+          "symbol": "RKLB",
+          "market": "US",
+          "role": "太空發射與衛星零組件",
+          "note": "Serenity 11 月重申長期看好"
+        },
+        {
+          "symbol": "VPG",
+          "market": "US",
+          "role": "精密力感測器（機器人靈巧手）",
+          "note": "需防範中國供應商替代風險"
+        },
+        {
+          "symbol": "VLN",
+          "market": "US",
+          "role": "車用／機器人高速視覺傳輸晶片",
+          "note": "淨現金充裕的小盤估值修復案例"
+        }
       ]
     },
     {
       "sector": "上游設備、載板、稀土與 PQC 資安",
       "thesis": "美中科技博弈與國安升級下的不可繞過節點：IC 載板、西方稀土替代、後量子密碼（PQC）硬體遷移。",
       "tickers": [
-        { "symbol": "MP", "market": "US", "role": "美國稀土龍頭", "note": "西方去中化稀土替代政策焦點" },
-        { "symbol": "NET", "market": "US", "role": "邊緣資安與 PQC 遷移", "note": "NSA 後量子加密強制遷移受惠觀察" },
-        { "symbol": "MU", "market": "US", "role": "HBM / DRAM 存儲龍頭", "note": "關注低前瞻本益比與盈利回購支撐" }
+        {
+          "symbol": "MP",
+          "market": "US",
+          "role": "美國稀土龍頭",
+          "note": "西方去中化稀土替代政策焦點"
+        },
+        {
+          "symbol": "NET",
+          "market": "US",
+          "role": "邊緣資安與 PQC 遷移",
+          "note": "NSA 後量子加密強制遷移受惠觀察"
+        },
+        {
+          "symbol": "MU",
+          "market": "US",
+          "role": "HBM / DRAM 存儲龍頭",
+          "note": "關注低前瞻本益比與盈利回購支撐"
+        }
       ]
     }
   ]
