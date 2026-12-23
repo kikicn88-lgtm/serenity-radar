@@ -1,0 +1,26 @@
+{
+  "name": "Serenity 情報雷達 — AI 供應鏈瓶頸追蹤",
+  "short_name": "Serenity雷達",
+  "description": "自動追蹤 X 股票大神 Serenity (@aleabitoreddit) 的最新市場看法、AI 供應鏈卡脖子研究與波段風控對照",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0A0E14",
+  "theme_color": "#0A0E14",
+  "lang": "zh-Hant",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

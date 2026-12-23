@@ -1,0 +1,41 @@
+name: Sync Serenity Radar
+
+on:
+  schedule:
+    # Run automatically every 2 hours (at minute 15)
+    - cron: '15 */2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch latest Serenity updates
+        env:
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 scripts/fetch_serenity.py
+
+      - name: Commit and push if updated
+        run: |
+          if git diff --quiet data/feed.json; then
+            echo "No changes in data/feed.json"
+            exit 0
+          fi
+          git config user.name "Serenity Radar Bot"
+          git config user.email "actions@github.com"
+          git add data/feed.json
+          git commit -m "chore(radar): auto-sync Serenity updates ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+          git push

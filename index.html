@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover" />
+  <title>Serenity 情報雷達 — AI 供應鏈瓶頸自動追蹤</title>
+  <meta name="description" content="自動追蹤 X 股票大神 Serenity (@aleabitoreddit) 最新市場觀點、AI 供應鏈卡脖子研究、實單動態與波段風控對照。" />
+
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Serenity雷達" />
+  <meta name="theme-color" content="#0A0E14" />
+
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./icons/favicon.svg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="brand">
+        <div class="brand-mark">
+          <img src="./icons/favicon.svg" alt="Serenity 情報雷達" />
+        </div>
+        <div>
+          <h1 class="brand-title">Serenity 情報雷達</h1>
+          <div class="brand-sub mono">@aleabitoreddit · 每 2 小時自動追蹤</div>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button id="btn-refresh" class="icon-btn" type="button" aria-label="重新載入最新動態" title="重新載入">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
+            <path d="M3 3v5h5"/>
+            <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/>
+            <path d="M16 16h5v5"/>
+          </svg>
+        </button>
+        <button id="btn-add-note" class="pill-btn" type="button">＋ 筆記</button>
+      </div>
+    </header>
+
+    <main class="app-main">
+      <!-- TAB 1: 最新動態 -->
+      <section id="panel-feed" class="tab-panel active" aria-label="Serenity 最新動態">
+        <div class="stance-card">
+          <div class="stance-top">
+            <span class="stance-label">最新市場定調</span>
+            <span id="last-synced-label" class="sync-time mono">同步中...</span>
+          </div>
+          <h2 id="stance-headline" class="stance-headline">載入中...</h2>
+          <p id="stance-body" class="stance-body"></p>
+          <div class="stance-links">
+            <a class="link-chip accent" href="https://x.com/aleabitoreddit" target="_blank" rel="noopener noreferrer">開啟 X 原頁 ↗</a>
+            <a class="link-chip" href="https://kikicn88-lgtm.github.io/my-trading-cockpit/" target="_blank" rel="noopener noreferrer">前往波段作戰室 →</a>
+          </div>
+        </div>
+
+        <div class="search-wrap">
+          <input id="feed-search" class="input" type="search" placeholder="搜尋股票代號（如 AXTI、NBIS、SIVE）或關鍵字..." autocomplete="off" />
+        </div>
+
+        <div class="filter-scroll" id="category-filters" role="group" aria-label="貼文分類篩選">
+          <button class="filter-chip active" data-cat="ALL" type="button">全部動態</button>
+          <button class="filter-chip" data-cat="新瓶頸論點" type="button">新瓶頸論點</button>
+          <button class="filter-chip" data-cat="實單與驗證" type="button">實單與驗證</button>
+          <button class="filter-chip" data-cat="市場與大盤" type="button">市場與大盤</button>
+          <button class="filter-chip" data-cat="風險與警示" type="button">風險與警示</button>
+          <button class="filter-chip" data-cat="個人筆記" type="button">我的筆記</button>
+        </div>
+
+        <div id="feed-list" class="card-stack"></div>
+      </section>
+
+      <!-- TAB 2: 瓶頸地圖 -->
+      <section id="panel-map" class="tab-panel" aria-label="AI 供應鏈瓶頸地圖">
+        <div class="section-header" style="margin-top: 0;">
+          <h2 class="section-title">Serenity 核心卡脖子賽道地圖</h2>
+          <span class="badge badge-cyan mono">物理瓶頸</span>
+        </div>
+        <div id="chokepoint-list"></div>
+      </section>
+
+      <!-- TAB 3: 方法論與自動同步 -->
+      <section id="panel-playbook" class="tab-panel" aria-label="研究方法論與自動同步">
+        <div class="section-header" style="margin-top: 0;">
+          <h2 class="section-title">4 種貼文讀法（避免盲目追高）</h2>
+        </div>
+        <div class="card">
+          <div class="bucket-grid">
+            <div class="bucket-tile">
+              <div class="bucket-title" style="color: var(--cyan-strong);">1. 新瓶頸論點</div>
+              <div class="bucket-desc">含金量最高。通常需 5～60 個交易日等待訂單與機構驗證，先加入觀察清單。</div>
+            </div>
+            <div class="bucket-tile">
+              <div class="bucket-title" style="color: var(--bull);">2. 錯殺重申</div>
+              <div class="bucket-desc">因媒體誤讀或可轉債拋壓大跌時重申，觀察量縮止跌訊號再分批。</div>
+            </div>
+            <div class="bucket-tile">
+              <div class="bucket-title" style="color: var(--gold);">3. 供應鏈名單</div>
+              <div class="bucket-desc">純研究地圖／眾包清單，未必有持倉，嚴禁看到名單就市價追買。</div>
+            </div>
+            <div class="bucket-tile">
+              <div class="bucket-title" style="color: var(--bear);">4. 驗證慶功</div>
+              <div class="bucket-desc">舊邏輯已兌現，多屬漲勢後段，除非估值重置否則防範接最後一棒。</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-header">
+          <h2 class="section-title">6 步卡脖子選股自檢表</h2>
+          <span id="playbook-progress" class="badge badge-cyan mono">0 / 6</span>
+        </div>
+        <div class="card">
+          <div id="chokepoint-checklist" class="check-list"></div>
+        </div>
+
+        <div class="section-header">
+          <h2 class="section-title">跟單高回撤風控紅線</h2>
+        </div>
+        <div class="risk-box" style="margin-bottom: 14px;">
+          <strong>務必記住：</strong>Serenity 專攻小市值高 Beta 供應鏈股，2026 下半年多檔標的曾自高點回撤 <strong>50%～85%</strong>。請把他當「上游選股雷達」，進場前一定要回 <strong>波段作戰室</strong> 用 1R（1%～1.5%）計算倉位並嚴守結構停損，絕不使用高槓桿。
+        </div>
+
+        <div class="section-header">
+          <h2 class="section-title">GitHub Actions 自動追蹤與外部連結</h2>
+        </div>
+        <div class="card">
+          <p class="stance-body" style="margin-bottom: 12px;">
+            本專案已內建 GitHub Actions 每 2 小時自動抓取公開快訊與更新 <span class="mono">data/feed.json</span>。若在 GitHub Repo Secrets 填入 <span class="mono">TELEGRAM_BOT_TOKEN</span> 與 <span class="mono">TELEGRAM_CHAT_ID</span>，有新動態即自動推送到您的 iPhone Telegram。
+          </p>
+          <div style="display: grid; gap: 8px;">
+            <a class="btn-primary" href="https://kikicn88-lgtm.github.io/my-trading-cockpit/" target="_blank" rel="noopener noreferrer">開啟我的「波段作戰室」算倉位 →</a>
+            <a class="btn-secondary" href="https://www.trackserenity.com/zh" target="_blank" rel="noopener noreferrer">開啟 TrackSerenity 即時存檔 ↗</a>
+            <a class="btn-secondary" href="https://github.com/kikicn88-lgtm/serenity-radar/actions" target="_blank" rel="noopener noreferrer">檢視 GitHub Actions 自動追蹤紀錄 ↗</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <nav class="tabbar" aria-label="主導覽列">
+      <button class="tab-btn active" data-tab="feed" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"/>
+          <path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"/>
+          <circle cx="12" cy="12" r="2"/>
+          <path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5"/>
+          <path d="M19.1 4.9C23 8.8 23 15.1 19.1 19"/>
+        </svg>
+        <span>最新動態</span>
+      </button>
+      <button class="tab-btn" data-tab="map" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+          <polyline points="2 17 12 22 22 17"/>
+          <polyline points="2 12 12 17 22 12"/>
+        </svg>
+        <span>瓶頸地圖</span>
+      </button>
+      <button class="tab-btn" data-tab="playbook" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+          <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+        </svg>
+        <span>方法論</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Add Personal Research Note Sheet -->
+  <div id="sheet-backdrop" class="sheet-backdrop" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+    <div class="sheet">
+      <div class="sheet-handle"></div>
+      <div class="sheet-header">
+        <h3 id="sheet-title" class="sheet-title">記一筆 Serenity 追蹤筆記</h3>
+        <button id="sheet-close" class="icon-btn" style="width: 32px; height: 32px;" type="button" aria-label="關閉">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+      <div class="sheet-body">
+        <form id="form-note">
+          <div class="field">
+            <label for="note-title">標題 / 核心觀點</label>
+            <input id="note-title" class="input" type="text" placeholder="如：Serenity 點名某 CPO 上游產能吃緊" required />
+          </div>
+          <div class="field">
+            <label for="note-tickers">相關代號（逗號分隔）</label>
+            <input id="note-tickers" class="input mono" type="text" placeholder="如 AXTI, LITE, 0700.HK" />
+          </div>
+          <div class="field">
+            <label for="note-summary">貼文重點與我的波段觀察</label>
+            <textarea id="note-summary" class="input" placeholder="記下原推論點、等待回測的支撐價位或財報時間..." required></textarea>
+          </div>
+          <div class="field">
+            <label for="note-url">原貼文網址（選填）</label>
+            <input id="note-url" class="input" type="url" placeholder="https://x.com/aleabitoreddit/status/..." />
+          </div>
+          <button class="btn-primary" type="submit">儲存到本機雷達</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
