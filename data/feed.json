@@ -1,7 +1,7 @@
 {
   "account": "@aleabitoreddit",
   "alias": "Serenity（白毛股神）",
-  "last_synced_utc": "2026-12-23T06:06:05Z",
+  "last_synced_utc": "2026-12-23T07:11:05Z",
   "market_stance": {
     "status": "短線觀望波動 · 長線堅守上游瓶頸",
     "updated": "2026-12-22",
@@ -37,6 +37,30 @@
       ],
       "source": "X @aleabitoreddit / TechFlow 2026-12-22",
       "url": "https://www.techflowpost.com/en-US/newsletter/150810/ibiden-capacity-booked-to-2035-ai-supply-chain-bottleneck"
+    },
+    {
+      "id": "rss-27e4c5965333",
+      "date": "2026-12-20",
+      "category": "風險與警示",
+      "sentiment": "bearish",
+      "title": "「白毛股神」Serenity：Anthropic多頭或已進入倒計時，「馬」終究有壽命 - 鉅亨網",
+      "summary": "「白毛股神」Serenity：Anthropic多頭或已進入倒計時，「馬」終究有壽命 鉅亨網",
+      "takeaway": "自動新聞雷達捕捉：請確認屬於「新瓶頸論點」或「實單驗證」，切勿於短線暴拉當日追高。",
+      "tickers": [],
+      "source": "鉅亨網 · 自動同步",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE45R2wxOXRwVmhOWEdydGYzdFdFTi1HMll2M3JfS0ZIVzQxR19CSlRIY00zMWlZQnJPX3kzTHBDX19oMXE2RFZ1bEVacUZ2Sk0?oc=5"
+    },
+    {
+      "id": "rss-e341ddafc543",
+      "date": "2026-12-20",
+      "category": "風險與警示",
+      "sentiment": "bearish",
+      "title": "「白毛股神」Serenity疑似看空Anthropic：「馬」終究有壽命 - 富途牛牛",
+      "summary": "「白毛股神」Serenity疑似看空Anthropic：「馬」終究有壽命 富途牛牛",
+      "takeaway": "自動新聞雷達捕捉：請確認屬於「新瓶頸論點」或「實單驗證」，切勿於短線暴拉當日追高。",
+      "tickers": [],
+      "source": "富途牛牛 · 自動同步",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeThxenFJTEthbEN6QUJmbU1UZGd1TllVQ0pac2NqNGFTZW5ZY0I3cjYyTDQ4ZmdndmJ2cVBhZWlnMFVfZVdMa2dYY1ltSDJmLTNrQVJfUDR1ZDFNR1ZvNTJKMlVXX1BMRG5YX2Z1cFdkVGFJdTRzRzFNSVV4UXF1REpNcV90ME91SzRDOWFtNFE3YkFXOW8taHdpMDRWdXZoOVE?oc=5"
     },
     {
       "id": "curated-2026-12-19-ant",
