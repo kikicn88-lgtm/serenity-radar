@@ -1,7 +1,7 @@
 {
   "account": "@aleabitoreddit",
   "alias": "Serenity（白毛股神）",
-  "last_synced_utc": "2026-12-24T10:57:16Z",
+  "last_synced_utc": "2026-12-24T13:02:14Z",
   "market_stance": {
     "status": "短線觀望波動 · 長線堅守上游瓶頸",
     "updated": "2026-12-22",
@@ -151,6 +151,18 @@
       ],
       "source": "X @aleabitoreddit / TrackSerenity 2026-12-03",
       "url": "https://www.trackserenity.com/zh"
+    },
+    {
+      "id": "rss-4951c7740279",
+      "date": "2026-11-29",
+      "category": "新瓶頸論點",
+      "sentiment": "bullish",
+      "title": "白毛股神回應AI股神觀點 Serenity稱Neocloud投資邏輯成立 - singtao.ca",
+      "summary": "白毛股神回應AI股神觀點 Serenity稱Neocloud投資邏輯成立 singtao.ca",
+      "takeaway": "自動新聞雷達捕捉：請確認屬於「新瓶頸論點」或「實單驗證」，切勿於短線暴拉當日追高。",
+      "tickers": [],
+      "source": "singtao.ca · 自動同步",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOUW1WSk9USG1ZRlk1OTRVS2taampwSzM0QjBrZEV5TVhDa1YyV0xObkJwcUJPQzBrZFpjVExwV2NiXzVLVGp2cm5NbWwtUkpDaG41bHp3dWxxaU5VUTQ3N3BnQ1E4YmhqYVJLNXYtVTNTWFYwTnY4RWM2U0xBVDhuZGs4U21xQ3MzM1o0MUt2eDc3WTZUcXBKbDI5cmNuaFE5N29OQkhjS3RRRlRWNUdOaDJhaDhlNTRfbmQ4RGlIQVYyZkNIYlR3WVVmN2NGYW1IaDBIVUprMHU5dkdaSFRhQTh4M2VZOU5CNW9ZYzJiWktXNjhQQ3JZTE5wc3NGel9KUDVWTURVVTVENjdVVlNKeTFNUWVCQTAxdXpEbmlvSVlmNHJqeG51SExIWlhKOVcyQ0Q0SVpRYlRWRVhsUGtrZEZR0gGMAUFVX3lxTE11d3ZmTjJLTDh3WjR2aE85V2dRZnhxOHF6Q0hHbXZORFRVeGVKOGFZa3VHVk9BQy1fM3NZQVVuMUVLSng4bWZsOTlwZGxPeFBkVGlJZi1QY3JqU3lBWndZeHNpTHNDcWhzbE5aTzlvbDdvMkw0MWROdExKV2JaeExfNlF0ZXZQN0VGV25l?oc=5"
     }
   ],
   "chokepoint_map": [
