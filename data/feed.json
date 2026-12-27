@@ -1,7 +1,7 @@
 {
   "account": "@aleabitoreddit",
   "alias": "Serenity（白毛股神）",
-  "last_synced_utc": "2026-12-27T16:43:46Z",
+  "last_synced_utc": "2026-12-27T18:50:20Z",
   "market_stance": {
     "status": "短線觀望波動 · 長線堅守上游瓶頸",
     "updated": "2026-12-22",
@@ -87,6 +87,18 @@
       ],
       "source": "X @aleabitoreddit / Odaily 2026-12-19",
       "url": "https://news.cnyes.com/news/id/6699840"
+    },
+    {
+      "id": "rss-e3e45759bfa2",
+      "date": "2026-12-16",
+      "category": "新瓶頸論點",
+      "sentiment": "bullish",
+      "title": "「白毛股神」Serenity：AI產業鏈部分關鍵零部件仍面臨供應瓶頸，2027年需求韌性或被低估 - 富途牛牛",
+      "summary": "「白毛股神」Serenity：AI產業鏈部分關鍵零部件仍面臨供應瓶頸，2027年需求韌性或被低估 富途牛牛",
+      "takeaway": "自動新聞雷達捕捉：請確認屬於「新瓶頸論點」或「實單驗證」，切勿於短線暴拉當日追高。",
+      "tickers": [],
+      "source": "富途牛牛 · 自動同步",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRW8xcDZfMUZJNTgwb0tKSjdGRS1xZDhGdmxld0xEbFYtT19vTVJyR1V0aFhqWDRYa3FPWnF5TUVHSmdwdm9SWi1hOTE5NUVIcmp0alBaSlo4NjFzLWFTeHhOeFd6ZlZmVC1DelhSVWFMdGpmZURTOVhZYk1hQ2ZnYzBORG9qNXkzVVRrNEFhbS10SGhkc3Jxd3Y3Z3V5Q3dxeXc?oc=5"
     },
     {
       "id": "rss-a0221ea9fe6b",
